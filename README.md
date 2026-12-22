@@ -42,7 +42,7 @@ An LLM designs test cases from what it sees on a web page, and a human approves 
 
 ### [PetSpot: Location-Aware Pet Social Platform](https://github.com/3essawyy/petSpot-dev) · [Live](https://www.myssoft.tech/)
 Social feeds, proximity matchmaking with PostGIS, and real-time chat.
-*NestJS · PostgreSQL · Socket.IO · Next.js*
+*Node.js · PostgreSQL · WebSockets · Next.js*
 
 ### [Pulsify: Audio Streaming & Artist Platform](https://github.com/Pulsify-dev/Backend) `team project`
 Backend work on upload and streaming pipelines, subscriptions, search and messaging.
@@ -94,7 +94,6 @@ Backend work on upload and streaming pipelines, subscriptions, search and messag
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
