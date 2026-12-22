@@ -41,7 +41,7 @@ An LLM designs test cases from what it sees on a web page, and a human approves 
 *Python · FastAPI · Playwright · Gemini / Ollama*
 
 ### [PetSpot: Location-Aware Pet Social Platform](https://github.com/3essawyy/petSpot-dev) · [Live](https://www.myssoft.tech/)
-Social feeds, proximity matchmaking with PostGIS, and real-time chat.
+Social feeds, swipe-based matchmaking and real-time chat.
 *Node.js · PostgreSQL · WebSockets · Next.js*
 
 ### [Pulsify: Audio Streaming & Artist Platform](https://github.com/Pulsify-dev/Backend) `team project`
