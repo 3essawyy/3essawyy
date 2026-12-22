@@ -24,7 +24,7 @@ Final-year Computer Engineering student at Cairo University and Software Enginee
 ### Software Engineer Intern, Valeo `June 2026 – Present`
 - Built 150+ Java integration tests (RestAssured, TestNG) for infrastructure middleware services
 - Built an event-driven CI/CD proof of concept triggered by GitHub webhooks
-- Built Selenium UI automation and a multi-agent AI test generator
+- Maintained Selenium UI automation and contributed to a team-built multi-agent AI test generator
 
 ### Cloud Engineering (Observability) Trainee, Ejada `August 2026`
 Metrics, logs, traces, SRE golden signals and root-cause analysis.
