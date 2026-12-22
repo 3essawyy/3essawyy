@@ -26,7 +26,7 @@ Final-year Computer Engineering student at Cairo University and Software Enginee
 - Built an event-driven CI/CD proof of concept triggered by GitHub webhooks
 - Maintained Selenium UI automation and contributed to a team-built multi-agent AI test generator
 
-### Cloud Engineering (Observability) Trainee, Ejada `August 2026`
+### Cloud Engineering (Observability) Intern, Ejada `August 2026`
 Metrics, logs, traces, SRE golden signals and root-cause analysis.
 
 ### Software Engineering Intern, e& Egypt `August 2025`
